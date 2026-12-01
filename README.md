@@ -26,7 +26,8 @@ USAGE:
 
 2. Select the "apps" tab in the dropdown menu and select SEMMF
 
-3. Click mouse1 while aiming at the screen and holding alt, this opens the selection menu.
+3. Holding down the alt key while looking at the LCD will cause a curser to appear, click mouse1 while holding down alt
+   to open the file selection menu.
 
 4. Select any images, gifs, videos you want to display and click ok, done.
 
