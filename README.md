@@ -40,4 +40,5 @@ ROADMAP:
 1. Improve tool UI
 2. Implement img to monospace converter into tool
 3. Implement a soundblock sound pack maker
-4. Fix bugs as they are discovered
+4. Implement simple games like minesweeper  or chess (open for reccomendations)
+5. Fix bugs as they are discovered
