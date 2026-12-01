@@ -1,5 +1,6 @@
 # Space-Engineers-Multi-Media-Framework-SEMMF-
 A mod/tool to get photos, gifs and videos to display on lcd's more easily.
+WARNING: THIS IS A TEST/BETA BUILD, DON'T EXPECT IT TO BE PERFECT.
 
 INSTALLATION:
 
@@ -42,3 +43,5 @@ ROADMAP:
 3. Implement a soundblock sound pack maker
 4. Implement simple games like minesweeper  or chess (open for reccomendations)
 5. Fix bugs as they are discovered
+
+AI Disclosure: AI has been used to do most of the coding, as I am still learning how to code. Hope to one day rerelease it without any AI code at all.
