@@ -32,11 +32,9 @@ USAGE:
 4. Select any images, gifs, videos you want to display and click ok, done.
 
 5. You can change the layout of image boxes or choose to display multiple images
-   by clicking the menu button in the upper left corner of the LCD.
+   by clicking the menu button in the upper left corner of the LCD and the "Format" button.
 
-6. You can open the selection menu by clicking the cogwheel icon
-   (appears when hovering the curser next to the menu button mentioned in 5.) and select/change a displayed file that way.
-   When displaying multiple images at once, every image box has a respective selection menu, accessed by their respective cogwheel icons in their left corners.
+6. You can open the selection menu of a box by clicking the menu button and selecting the box you want to edit.
 
 ROADMAP:
 1. Improve tool UI
