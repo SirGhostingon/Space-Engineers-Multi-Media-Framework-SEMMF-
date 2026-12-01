@@ -10,6 +10,7 @@ INSTALLATION:
    C:\Users\YOURNAME\AppData\Roaming\SpaceEngineers\Mods
 
 3. Navigate to the "Tool" and run tool.bat, wait for the install process to finish and the tool to open
+   (command prompt will open, and python packages will be installed)
 
 4. Create a pack by clicking "New pack"
 
@@ -33,3 +34,9 @@ USAGE:
 
 6. You can change the layout of image boxes, choose to display multiple images
    and change images with the menu button in the upper left corner of the LCD.
+
+ROADMAP:
+-Improve tool UI
+-Implement img to monospace converter into tool
+-Implement a soundblock sound pack maker
+-Fix bugs as they are discovered
