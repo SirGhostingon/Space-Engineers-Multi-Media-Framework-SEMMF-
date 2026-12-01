@@ -36,7 +36,7 @@ USAGE:
    and change images with the menu button in the upper left corner of the LCD.
 
 ROADMAP:
--Improve tool UI
--Implement img to monospace converter into tool
--Implement a soundblock sound pack maker
--Fix bugs as they are discovered
+1. Improve tool UI
+2. Implement img to monospace converter into tool
+3. Implement a soundblock sound pack maker
+4. Fix bugs as they are discovered
